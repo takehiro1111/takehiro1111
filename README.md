@@ -3,7 +3,7 @@
 [![X Follow](https://img.shields.io/twitter/follow/AT01955203?style=for-the-badge&logo=x&logoColor=white&label=Follow&color=000000)](https://x.com/AT01955203) 
 
 ```
-🔧 AS-IS: Backend / SRE / Infra
+🔧 AS-IS: Backend / SRE
 🎯 GOAL : Tech Lead
 ```
 ## 📄 Resume
