@@ -3,7 +3,7 @@
 [![X Follow](https://img.shields.io/twitter/follow/AT01955203?style=for-the-badge&logo=x&logoColor=white&label=Follow&color=000000)](https://x.com/AT01955203) 
 
 ```
-🔧 AS-IS: Backend / SRE / Infra
+🔧 AS-IS: Backend / SRE
 🎯 GOAL : Tech Lead
 ```
 ## 📄 Resume
@@ -12,8 +12,3 @@
 
 ## 📝 Output
 [![Zenn](https://img.shields.io/badge/Zenn-3EA8FF?style=for-the-badge&logo=zenn&logoColor=white)](https://zenn.dev/takehiro1111) [![Qiita](https://img.shields.io/badge/Qiita-55C500?style=for-the-badge&logo=qiita&logoColor=white)](https://qiita.com/takehiro1111)
----
-
-## 📊 GitHub Stats
-![Top Langs](https://github-readme-stats-silk-gamma-51.vercel.app/api/top-langs/?username=takehiro1111&layout=compact&theme=dark&count_private=true&cache_seconds=0)
-
